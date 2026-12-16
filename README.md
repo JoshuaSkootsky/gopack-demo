@@ -1,5 +1,7 @@
 # gopack
 
+[![CI](https://github.com/JoshuaSkootsky/gopack-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/JoshuaSkootsky/gopack-demo/actions/workflows/ci.yml)
+
 **A fast, rootless, single-binary Dockerfile builder written in Go.**
 
 `gopack` aims to turn a Dockerfile and a build context into a standard OCI container image — without a Docker daemon, without Docker-in-Docker, and without external helper binaries. It is a from-scratch implementation of the parts that make container builds work: Dockerfile semantics, overlay filesystem workspaces, rootless process execution, and layer/image assembly.
