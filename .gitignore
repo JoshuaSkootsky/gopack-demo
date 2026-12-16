@@ -1,0 +1,19 @@
+# Build output
+/bin/
+/dist/
+/gopack
+
+# Test and coverage artifacts
+*.test
+*.out
+coverage.*
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
